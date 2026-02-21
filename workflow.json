@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Content Brief",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "content_assistant",
+      "type": "Agent",
+      "label": "Portfolio Content Assistant",
+      "nodeCategory": "agent",
+      "agent_id": "6999612e730bbd74d53e89cf",
+      "agent_name": "Portfolio Content Assistant",
+      "description": "Helps generate polished project descriptions, skill summaries, bio text, and section copy for the portfolio website. Takes user input about a project or skill and produces compelling, concise content suited for a futuristic portfolio tone.",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Generated Content",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "content_assistant"
+    },
+    {
+      "source": "content_assistant",
+      "target": "output_node"
+    }
+  ]
+}

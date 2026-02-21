@@ -1,0 +1,18 @@
+{
+  "agent_name": "Portfolio Content Assistant",
+  "agent_id": "6999612e730bbd74d53e89cf",
+  "description": "Helps generate polished project descriptions, skill summaries, bio text, and section copy for the portfolio website. Takes user input about a project or skill and produces compelling, concise content suited for a futuristic portfolio tone.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "content": "string",
+    "content_type": "string",
+    "tone": "string"
+  },
+  "example_response": {
+    "content": "The generated portfolio content text",
+    "content_type": "The type of content generated (project_description, skill_summary, bio_text, section_copy)",
+    "tone": "The tone used in the generated content"
+  }
+}
